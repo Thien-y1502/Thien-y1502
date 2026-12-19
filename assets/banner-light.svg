@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Bui Phi Hung — Quantum Systems, Quantum AI, and Cybersecurity Assurance">
+  <defs>
+    <linearGradient id="bgLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#faf8f4"/>
+      <stop offset="100%" stop-color="#f2ede4"/>
+    </linearGradient>
+    <linearGradient id="accentBarLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f4c5c"/>
+      <stop offset="100%" stop-color="#196c82"/>
+    </linearGradient>
+    <pattern id="gridLight" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#e4ddd0" stroke-width="0.65" opacity="0.65"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0.5" y="0.5" width="1199" height="249" rx="10" fill="url(#bgLight)" stroke="#ddd5c7" stroke-width="1"/>
+  <rect x="740" y="1" width="459" height="248" rx="10" fill="url(#gridLight)" opacity="0.6"/>
+
+  <!-- Left Editorial Accent Bar -->
+  <rect x="34" y="34" width="4.5" height="182" rx="2.25" fill="url(#accentBarLight)"/>
+
+  <!-- Left Typography Column -->
+  <text x="58" y="60" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="2.2" fill="#0f4c5c">
+    QUANTUM SYSTEMS  ·  QUANTUM AI  ·  CYBERSECURITY ASSURANCE
+  </text>
+
+  <text x="56" y="114" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="700" fill="#141923">
+    Bùi Phi Hùng
+  </text>
+
+  <text x="58" y="148" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="500" fill="#374151">
+    Researcher &amp; Systems Architect · PTIT Ho Chi Minh City · STC Club President
+  </text>
+
+  <text x="58" y="176" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" fill="#5b6472">
+    Freestanding Quantum Microkernels, 300K NV-Center Control, Bilinear QML &amp; Fail-Closed Assurance
+  </text>
+
+  <!-- Subtle Hairline Divider -->
+  <line x1="58" y1="196" x2="722" y2="196" stroke="#ddd5c7" stroke-width="1"/>
+
+  <!-- Bottom Metadata Row -->
+  <text x="58" y="218" font-family="Consolas, 'JetBrains Mono', 'Courier New', monospace" font-size="11.5" fill="#0f4c5c" font-weight="600">
+    buiphihung.vercel.app
+  </text>
+  <text x="206" y="218" font-family="Consolas, 'JetBrains Mono', 'Courier New', monospace" font-size="11.5" fill="#6b7280">
+    ·  ORCID 0009-0002-0292-1017  ·  4 PyPI Packages  ·  Open-Source Systems &amp; Artifacts
+  </text>
+
+  <!-- Right Architectural Stack Diagram (Clean Academic Geometry, No Clipart) -->
+  <g transform="translate(768, 30)">
+    <text x="0" y="13" font-family="Consolas, 'JetBrains Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#9a6700">
+      VERIFIABLE RESEARCH STACK
+    </text>
+
+    <!-- Vertical Spine Connector -->
+    <line x1="20" y1="48" x2="20" y2="162" stroke="#0f4c5c" stroke-width="1.4" stroke-dasharray="3 3" opacity="0.65"/>
+
+    <!-- Layer 2 -->
+    <rect x="34" y="26" width="364" height="44" rx="6" fill="#ffffff" stroke="#d5cdbf" stroke-width="1"/>
+    <circle cx="20" cy="48" r="5" fill="#9a6700"/>
+    <line x1="25" y1="48" x2="34" y2="48" stroke="#9a6700" stroke-width="1.3"/>
+    <text x="48" y="45" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#141923">
+      L2 · Quantum AI &amp; Fail-Closed Assurance
+    </text>
+    <text x="48" y="61" font-family="Consolas, monospace" font-size="10.5" fill="#52606d">
+      qmemnet · bilinear-quantum · qverify · assurance-lab
+    </text>
+
+    <!-- Layer 1 -->
+    <rect x="34" y="83" width="364" height="44" rx="6" fill="#ffffff" stroke="#0f4c5c" stroke-width="1.25"/>
+    <circle cx="20" cy="105" r="5" fill="#0f4c5c"/>
+    <line x1="25" y1="105" x2="34" y2="105" stroke="#0f4c5c" stroke-width="1.3"/>
+    <text x="48" y="102" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f4c5c">
+      L1 · QOSys Rust no_std Microkernel &amp; QHAL
+    </text>
+    <text x="48" y="118" font-family="Consolas, monospace" font-size="10.5" fill="#52606d">
+      qosys.exec.v1 · 148.11x IPC · Stim + PyMatching QEC
+    </text>
+
+    <!-- Layer 0 -->
+    <rect x="34" y="140" width="364" height="44" rx="6" fill="#ffffff" stroke="#d5cdbf" stroke-width="1"/>
+    <circle cx="20" cy="162" r="5" fill="#196c82"/>
+    <line x1="25" y1="162" x2="34" y2="162" stroke="#196c82" stroke-width="1.3"/>
+    <text x="48" y="159" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#141923">
+      L0 · Physical QPUs &amp; 300K NV-Center Control
+    </text>
+    <text x="48" y="175" font-family="Consolas, monospace" font-size="10.5" fill="#52606d">
+      VietQPU · Ojanvu Planck 2 · Rigetti · IonQ · Tuna-17
+    </text>
+  </g>
+</svg>
